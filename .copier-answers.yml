@@ -1,0 +1,10 @@
+_src_path: ./copier-templates/python-package
+author_email: maerteijn@gmail.com
+author_name: Martijn Jacobs
+docker_image: zuban-lsp-playground
+github_username: maerteijn
+package_name: zuban_lsp_playground
+project_name: Zuban LSP Playground
+project_slug: zuban-lsp-playground
+python_specifier: '3.13'
+software_license: MIT License

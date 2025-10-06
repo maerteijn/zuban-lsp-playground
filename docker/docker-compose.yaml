@@ -1,0 +1,19 @@
+services:
+  devcontainer:
+    container_name: zuban-lsp-playground
+    image: zuban-lsp-playground
+    build:
+      context: ..
+      dockerfile: ./docker/Dockerfile
+    volumes:
+      - ..:/workspace
+    
+    working_dir: /workspace
+    restart: on-failure:3
+    command: |
+      /bin/bash -c "
+        trap "exit" SIGTERM
+        uv sync --link-mode=copy --extra dev && sleep infinity &
+        wait
+      "
+    

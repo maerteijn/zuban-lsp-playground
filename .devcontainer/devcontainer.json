@@ -1,0 +1,8 @@
+{
+  "name": "zuban-lsp-playground",
+  "dockerComposeFile": "../docker/docker-compose.yaml",
+  "service": "devcontainer",
+  "workspaceFolder": "/workspace",
+  "workspaceMount": "/workspace"
+}
+
